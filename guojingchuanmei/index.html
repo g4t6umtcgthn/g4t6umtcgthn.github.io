@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精传媒在线观看_国精传媒高清影视在线观看平台_国精传媒影视内容资讯</title>
+<meta name="description" content="国精传媒在线观看官方品牌页，介绍国精传媒在线观看平台的高清影视内容、精品剧集与纪录片片单、会员服务及观影体验资讯，帮助用户了解国精传媒在线观看的节目特色与服务动态。">
+<meta name="keywords" content="国精传媒在线观看,国精传媒,高清影视,在线观看平台,精品剧集,影视资讯">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#2b4b7e;
+  --brand-dark:#1c3358;
+  --brand-light:#4a76ad;
+  --accent:#c9922f;
+  --accent-soft:#f3e2c2;
+  --ink:#22303f;
+  --ink-soft:#4b5c6e;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --bg-alt:#eaf0f8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(28,51,88,.10);
+  --shadow-lg:0 16px 44px rgba(28,51,88,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-light) 60%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:900;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.16em}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .75rem;color:var(--brand-dark);font-size:.9rem;font-weight:600;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--bg-alt);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{color:var(--brand-dark);background:var(--accent-soft)}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 82% -18%,rgba(201,146,47,.20),transparent 62%),
+    radial-gradient(760px 400px at 6% 108%,rgba(74,118,173,.22),transparent 60%),
+    linear-gradient(160deg,#1c3358 0%,#2b4b7e 56%,#3a5f96 100%);
+  color:#fff;padding:4.2rem 1.2rem 4.6rem;
+}
+.hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:2.8rem;align-items:center}
+.hero-tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  border:1px solid rgba(243,226,194,.55);color:var(--accent-soft);
+  border-radius:999px;padding:.28rem .9rem;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.85rem);line-height:1.32;font-weight:800;
+  letter-spacing:.01em;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:#f2c777}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:#d9e4f3;max-width:34em;margin-bottom:1.6rem}
+.hero-actions{display:flex;gap:.85rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:11px;padding:.72rem 1.5rem;
+  font-size:.96rem;font-weight:700;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#20180a;border-color:var(--accent)}
+.btn-primary:hover{background:#dfa63d;color:#1a1305;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.1rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#f2c777;font-weight:800;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#c3d3e8;letter-spacing:.04em}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:20px;box-shadow:0 26px 60px rgba(0,0,0,.38);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-figure figcaption{
+  position:absolute;left:14px;bottom:14px;right:14px;
+  background:rgba(17,28,45,.72);backdrop-filter:blur(6px);
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:12px;padding:.6rem .85rem;font-size:.8rem;color:#e1eaf6;
+}
+
+/* ---------- shared ---------- */
+section{padding:3.6rem 1.2rem}
+.wrap{max-width:1200px;margin:0 auto}
+.sec-head{max-width:800px;margin-bottom:2rem}
+.sec-head .kicker{
+  font-size:.76rem;font-weight:800;letter-spacing:.2em;color:var(--brand-light);
+  display:inline-block;margin-bottom:.55rem;
+}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.35;color:var(--brand-dark);
+  font-weight:800;margin-bottom:.6rem;
+}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+.bg-alt{background:var(--bg-alt)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);transition:transform .24s,box-shadow .24s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-text p{margin-bottom:1rem;color:var(--ink-soft)}
+.about-text p strong{color:var(--brand-dark)}
+.about-figure img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.badges{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.badge{
+  font-size:.8rem;font-weight:700;color:var(--brand-dark);
+  background:var(--accent-soft);border-radius:999px;padding:.3rem .85rem;
+}
+
+/* ---------- programs ---------- */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.7rem}
+.chip{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;align-items:center}
+.search-input{
+  flex:1 1 260px;min-width:0;padding:.62rem .95rem;border-radius:11px;
+  border:1px solid var(--line);background:var(--white);font-size:.94rem;color:var(--ink);
+}
+.search-input:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(74,118,173,.18)}
+.search-hint{font-size:.84rem;color:var(--ink-soft)}
+.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.program-card{overflow:hidden;display:flex;flex-direction:column}
+.program-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.program-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.program-meta{font-size:.76rem;letter-spacing:.08em;color:var(--accent);font-weight:800}
+.program-card h3{font-size:1.06rem;color:var(--brand-dark);line-height:1.45}
+.program-card p{font-size:.9rem;color:var(--ink-soft)}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;color:var(--ink-soft);font-weight:700;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.like-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.fav-btn{
+  background:none;border:none;font-size:.82rem;font-weight:700;color:var(--ink-soft);padding:.3rem .2rem;
+}
+.fav-btn.active{color:var(--accent)}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);font-size:.92rem}
+
+/* ---------- schedule ---------- */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.2rem;align-items:start;
+  padding:1.05rem 1.2rem;
+}
+.tl-time{
+  font-weight:800;color:var(--brand);font-size:1rem;letter-spacing:.04em;
+  border-right:2px solid var(--accent-soft);padding-right:.6rem;
+}
+.tl-item h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.25rem}
+.tl-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- reviews ---------- */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.review-card{padding:1.35rem 1.3rem 1.1rem;display:flex;flex-direction:column;gap:.7rem}
+.review-card blockquote{font-size:.93rem;color:var(--ink-soft);border-left:3px solid var(--accent-soft);padding-left:.85rem}
+.review-who{font-size:.84rem;font-weight:800;color:var(--brand-dark)}
+.review-who span{display:block;font-weight:500;color:var(--ink-soft);font-size:.78rem}
+.review-actions{display:flex;gap:.5rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:.75rem;margin-top:auto}
+.small-btn{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:9px;
+  padding:.3rem .7rem;font-size:.8rem;font-weight:700;color:var(--ink-soft);transition:.2s;
+}
+.small-btn:hover{background:var(--white);color:var(--brand-dark);border-color:var(--brand-light)}
+.small-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* ---------- faq ---------- */
+.faq-list{max-width:900px;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:900;transition:.2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.15rem 1.05rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- cta ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 62%,var(--brand-light));
+  color:#fff;border-radius:20px;padding:2.6rem 1.8rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin-bottom:.7rem;color:#fff}
+.cta p{color:#dbe6f4;max-width:44em;margin:0 auto 1.5rem;font-size:.96rem}
+
+/* ---------- footer ---------- */
+.site-footer{background:#16263f;color:#b9c9dd;padding:3rem 1.2rem 1.6rem;font-size:.9rem}
+.footer-grid{
+  max-width:1200px;margin:0 auto;display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem;padding-bottom:2rem;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.site-footer h3{font-size:.94rem;color:#fff;margin-bottom:.85rem;letter-spacing:.05em}
+.site-footer a{color:#b9c9dd}
+.site-footer a:hover{color:#f2c777}
+.site-footer li{margin-bottom:.45rem}
+.footer-brand p{color:#93a7c0;font-size:.86rem;margin-top:.7rem;max-width:26em}
+.footer-bottom{
+  max-width:1200px;margin:0 auto;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.8rem;color:#8095b0;
+}
+.copy-btn{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  color:#dbe6f4;border-radius:8px;padding:.32rem .8rem;font-size:.8rem;transition:.2s;
+}
+.copy-btn:hover{background:rgba(255,255,255,.18)}
+.copy-btn.done{background:var(--accent);color:#20180a;border-color:var(--accent)}
+
+/* ---------- toast / top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,24px);
+  background:var(--brand-dark);color:#fff;padding:.68rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:150;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--brand-dark);font-size:1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* ---------- modal ---------- */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,42,.6);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:300;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--white);border-radius:16px;max-width:520px;width:100%;
+  padding:1.6rem 1.5rem;box-shadow:var(--shadow-lg);
+}
+.modal h3{color:var(--brand-dark);font-size:1.12rem;margin-bottom:.7rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.7rem}
+.modal .close-row{text-align:right;margin-top:1rem}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero{padding:3.2rem 1.2rem 3.6rem}
+  .program-grid{grid-template-columns:repeat(2,1fr)}
+  .review-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    flex-basis:100%;margin-left:0;display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding-top:.4rem}
+  .main-nav a{padding:.62rem .8rem}
+  .program-grid{grid-template-columns:1fr}
+  .review-grid{grid-template-columns:1fr}
+  .tl-item{grid-template-columns:1fr;gap:.3rem}
+  .tl-time{border-right:none;border-left:3px solid var(--accent-soft);padding-left:.7rem;padding-right:0}
+  section{padding:2.6rem 1rem}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+  .footer-bottom{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="国精传媒在线观看 首页">
+      <span class="logo-mark" aria-hidden="true">国精</span>
+      <span>国精传媒在线观看<small>GUOJING MEDIA ONLINE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" aria-current="true">品牌简介</a></li>
+        <li><a href="#programs">精品片单</a></li>
+        <li><a href="#schedule">今日排播</a></li>
+        <li><a href="#reviews">观众点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">了解会员</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">高清影视 · 精品内容 · 稳定播放</span>
+        <h1 id="heroTitle">国精传媒在线观看<br>把<em>值得反复品味</em>的好内容，放在离你最近的地方</h1>
+        <p class="lead">国精传媒在线观看聚焦剧集、纪录片与人文影像的内容整理与在线播放服务。我们坚持清晰的片单结构、稳定的播放体验与克制的推荐方式，让每一次打开页面，都能更快找到真正想看的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">查看精品片单</a>
+          <a class="btn btn-ghost" href="#schedule">今日排播安排</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,200+</strong><span>整理入库作品</span></div>
+          <div><strong>8</strong><span>内容主题分区</span></div>
+          <div><strong>24h</strong><span>播放服务巡检</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="国精传媒在线观看影院级放映厅场景，暖色灯光下的银幕与观众席" width="1000" height="750" fetchpriority="high">
+        <figcaption>国精传媒在线观看内容团队以“少而准”为标准筛选片单，兼顾画质、叙事与观看节奏。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <div class="sec-head">
+          <span class="kicker">品牌简介</span>
+          <h2 id="aboutTitle">国精传媒在线观看是什么</h2>
+        </div>
+        <p><strong>国精传媒在线观看</strong>是一个以中文影视内容为核心的在线观看服务品牌，主要面向偏好完整叙事、重视画面质感的观众群体。平台将剧集、纪录影像、人文专题与影像短片按主题重新归类，让用户不必在海量条目中反复翻找，就能沿着一条清晰的线索持续看下去。</p>
+        <p>在内容组织上，国精传媒在线观看采用“主题分区 + 编辑推荐 + 排播日历”的组合方式。主题分区解决“看什么方向”的问题，编辑推荐回答“这一部为什么值得看”，排播日历则帮助用户安排每天的观看时间。三者互相配合，构成较为完整的在线观看路径。</p>
+        <p>在播放体验上，平台持续优化起播速度、清晰度切换与断点续看能力，并对高并发时段的播放服务做例行巡检。我们相信，<strong>国精传媒在线观看</strong>的价值不只在片库规模，更在于用户从进入页面到开始播放之间那段路径是否足够顺畅。</p>
+        <div class="badges">
+          <span class="badge">主题化片单</span>
+          <span class="badge">高清画质</span>
+          <span class="badge">断点续看</span>
+          <span class="badge">编辑推荐</span>
+        </div>
+      </div>
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="国精传媒在线观看内容编辑室，工作人员正在讨论剧集片单与影像素材" width="900" height="620" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="programs" class="bg-alt" aria-labelledby="programsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">精品片单</span>
+        <h2 id="programsTitle">国精传媒在线观看本周推荐</h2>
+        <p>以下片单由内容编辑按主题与口碑综合排序，支持按标签筛选与关键词搜索。喜欢的内容可以点亮“想看”，也可以加入收藏，稍后在个人片单中继续浏览。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="programSearch" class="search-hint">搜索片单：</label>
+        <input class="search-input" id="programSearch" type="search" placeholder="输入片名、主题或标签，例如：纪实 / 都市 / 山野" autocomplete="off">
+        <span class="search-hint" id="searchCount" aria-live="polite">共 6 部作品</span>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="片单标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧集" aria-pressed="false">剧集</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <button class="chip" data-filter="人文" aria-pressed="false">人文</button>
+        <button class="chip" data-filter="短片" aria-pressed="false">短片</button>
+      </div>
+
+      <div class="program-grid" id="programGrid">
+
+        <article class="card program-card" data-tags="剧集 都市">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="国精传媒在线观看都市剧集《长街灯火》剧照，夜晚城市街道与行走的行人" width="800" height="500" loading="lazy">
+          <div class="program-body">
+            <span class="program-meta">剧集 · 都市叙事</span>
+            <h3>长街灯火</h3>
+            <p>以一条老街区为轴，讲述三代人日常生活的流转。国精传媒在线观看为此剧提供多清晰度切换与分集断点续看。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like>想看 <span class="like-num">128</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card program-card" data-tags="纪录 人文">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="国精传媒在线观看纪实作品《山野之间的四季》画面，晨雾中的森林与光线" width="800" height="500" loading="lazy">
+          <div class="program-body">
+            <span class="program-meta">纪录 · 自然人文</span>
+            <h3>山野之间的四季</h3>
+            <p>跟随四位常年行走山野的记录者，用一年时间记录四季更替与劳作节奏，画面以自然光为主，适合大屏观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like>想看 <span class="like-num">96</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card program-card" data-tags="剧集 人文">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="国精传媒在线观看剧集《书页之外》拍摄现场，摄影机与灯光设备" width="800" height="500" loading="lazy">
+          <div class="program-body">
+            <span class="program-meta">剧集 · 人文题材</span>
+            <h3>书页之外</h3>
+            <p>一部围绕编辑与作者关系展开的剧集，讨论文字、选择与坚持。国精传媒在线观看提供完整剧集目录与角色关系梳理。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like>想看 <span class="like-num">84</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card program-card" data-tags="纪录 剧集">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="国精传媒在线观看纪录片《海岸线上的日常》画面，清晨海岸与薄雾" width="800" height="500" loading="lazy">
+          <div class="program-body">
+            <span class="program-meta">纪录 · 生活纪实</span>
+            <h3>海岸线上的日常</h3>
+            <p>记录沿海小城普通人的一天，从早市到夜航，以时间为线索组织叙事，节奏舒缓，适合周末连续观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like>想看 <span class="like-num">73</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card program-card" data-tags="短片 人文">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="国精传媒在线观看人文短片《手艺人》拍摄画面，工作台与手工工具特写" width="800" height="500" loading="lazy">
+          <div class="program-body">
+            <span class="program-meta">短片 · 手艺人文</span>
+            <h3>手艺人</h3>
+            <p>每集十余分钟，聚焦一位手工艺者与他的工作台。短篇幅、强画面，适合在通勤或午休时完成一次完整观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like>想看 <span class="like-num">61</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card program-card" data-tags="剧集 短片">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="国精传媒在线观看短片集《夜行列车》画面，夜间列车车窗与灯光" width="800" height="500" loading="lazy">
+          <div class="program-body">
+            <span class="program-meta">短片 · 城市观察</span>
+            <h3>夜行列车</h3>
+            <p>三十分钟以内完成一次完整叙事，故事发生在夜班列车与站台之间，适合喜欢安静叙事的观众。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like>想看 <span class="like-num">52</span></button>
+              <button class="fav-btn" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到相关片单，试试更换关键词或取消标签筛选。</p>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">今日排播</span>
+        <h2 id="scheduleTitle">国精传媒在线观看 12 月 3 日排播安排</h2>
+        <p>排播安排每日更新一次，按内容主题与观看时段分配。以下时段均以本地时间为准，具体内容以上线页面为准。</p>
+      </div>
+      <div class="timeline">
+        <article class="card tl-item">
+          <div class="tl-time">08:00</div>
+          <div>
+            <h3>晨间纪录时段 · 海岸线上的日常</h3>
+            <p>以舒缓节奏开启一天，播放生活纪实类内容，适合通勤或早餐时收听式观看，支持移动端竖屏兼容显示。</p>
+          </div>
+        </article>
+        <article class="card tl-item">
+          <div class="tl-time">12:30</div>
+          <div>
+            <h3>午间短片时段 · 手艺人</h3>
+            <p>短篇幅内容优先，单集时长控制在十五分钟内，方便在工作日午休时段完成一次完整观看。</p>
+          </div>
+        </article>
+        <article class="card tl-item">
+          <div class="tl-time">19:30</div>
+          <div>
+            <h3>黄金剧集时段 · 长街灯火 第 12 集</h3>
+            <p>都市剧集更新时段，提供高清与超清双档清晰度，播放页支持自动续看下一集与剧集目录跳转。</p>
+          </div>
+        </article>
+        <article class="card tl-item">
+          <div class="tl-time">22:00</div>
+          <div>
+            <h3>夜间人文时段 · 书页之外</h3>
+            <p>人文题材剧集与访谈内容集中上线，晚间时段观众可参与评分与短评，优质点评会在次日汇总展示。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="bg-alt" aria-labelledby="reviewsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观众点评</span>
+        <h2 id="reviewsTitle">他们在国精传媒在线观看留下了这些评价</h2>
+        <p>以下点评来自近期观看用户，围绕片单结构、播放体验与内容选材展开。点击“有用”可表达认同，点击“展开”可查看完整短评。</p>
+      </div>
+      <div class="review-grid">
+
+        <article class="card review-card">
+          <blockquote>“片单分类很清楚，我想找纪实类内容时不用一页页翻，按主题点进去就能连续看下去。”</blockquote>
+          <div class="review-who">林舟<span>纪录片爱好者 · 观看时长 2 年</span></div>
+          <div class="review-actions">
+            <button class="small-btn" data-useful>有用 <span>36</span></button>
+            <button class="small-btn" data-more>展开</button>
+          </div>
+        </article>
+
+        <article class="card review-card">
+          <blockquote>“晚上看剧的时候切清晰度很顺畅，看到一半去接电话，回来还能从上次的位置继续。”</blockquote>
+          <div class="review-who">陈以安<span>都市剧观众 · 观看时长 1 年</span></div>
+          <div class="review-actions">
+            <button class="small-btn" data-useful>有用 <span>29</span></button>
+            <button class="small-btn" data-more>展开</button>
+          </div>
+        </article>
+
+        <article class="card review-card">
+          <blockquote>“人文短片这一块选得比较克制，每集都能讲完一件事，看完了不会觉得被吊着。”</blockquote>
+          <div class="review-who">苏映白<span>短片观众 · 观看时长 8 个月</span></div>
+          <div class="review-actions">
+            <button class="small-btn" data-useful>有用 <span>24</span></button>
+            <button class="small-btn" data-more>展开</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于国精传媒在线观看的常见问题</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精传媒在线观看支持哪些设备播放？</button>
+          <div class="faq-a"><p>目前支持桌面浏览器、平板与手机浏览器播放，页面会按屏幕宽度自动调整布局。播放页提供清晰度切换、全屏与断点续看功能，移动端还提供简化控制条，方便单手操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单多久更新一次？</button>
+          <div class="faq-a"><p>主题片单每周整理一次，编辑推荐每月做一次整体回顾。排播日历按日更新，若遇内容调整会提前在排播页面标注说明，已收藏的作品不受影响。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有的作品需要登录后才能继续观看？</button>
+          <div class="faq-a"><p>部分版权内容需要登录以记录观看进度与收藏状态。登录后可在个人片单中查看“继续观看”，跨设备同步最近一次播放位置，减少重复寻找的时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放中出现卡顿可以怎么处理？</button>
+          <div class="faq-a"><p>建议先切换一次清晰度，让播放器重新选择线路；若仍未改善，可刷新页面后继续播放，进度会自动保留。高峰期我们会对播放服务做例行巡检，并在排播页同步状态说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">从今天开始，用更从容的方式在线观看</h2>
+        <p>了解国精传媒在线观看的会员权益、片单更新节奏与服务说明，选择适合自己观看习惯的方式。也欢迎把喜欢的作品链接复制给朋友，一起讨论剧情与画面。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#programs">浏览全部片单</a>
+          <button class="btn btn-ghost" id="joinBtn" style="color:#fff">了解会员与投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>国精传媒在线观看</h3>
+      <p>以主题片单与稳定播放为核心的中文影视在线观看服务，关注内容质量、观看节奏与服务细节。</p>
+    </div>
+    <div>
+      <h3>内容导航</h3>
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#programs">精品片单</a></li>
+        <li><a href="#schedule">今日排播</a></li>
+        <li><a href="#reviews">观众点评</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>服务与支持</h3>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">会员说明</a></li>
+        <li><a href="#programs">片单检索</a></li>
+        <li><a href="#top">返回顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关注与分享</h3>
+      <ul>
+        <li>内容更新：每周一、周四</li>
+        <li>排播更新：每日 07:30</li>
+        <li>服务巡检：全天候例行检查</li>
+        <li><button class="copy-btn" id="copyLink">复制本页链接</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 国精传媒在线观看 · 本站内容为品牌展示与内容资讯页面</span>
+    <span>最后整理时间：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">会员与投稿说明</h3>
+    <p>国精传媒在线观看的会员权益围绕高清画质、断点续看与主题片单提前查看展开，具体权益以线上说明为准。</p>
+    <p>内容投稿通道面向影像创作者开放，可提交纪录短片、人文观察与城市生活题材作品，通过筛选后会进入编辑评审流程。</p>
+    <p>如需了解投稿要求与排播安排，可在片单页查看当前主题方向，再决定提交的作品类型。</p>
+    <div class="close-row"><button class="small-btn" id="modalClose">我知道了</button></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "国精传媒在线观看",
+  "alternateName": "国精传媒",
+  "url": "https://www.guojing-media.example.com/",
+  "description": "国精传媒在线观看品牌官方页面，提供高清影视片单、纪录与人文内容资讯、排播安排与在线观看服务说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "国精传媒在线观看",
+    "description": "中文影视内容在线观看服务品牌"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastTimer=null;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* 片单筛选 + 搜索 */
+  var grid=document.getElementById('programGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.program-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var search=document.getElementById('programSearch');
+  var countEl=document.getElementById('searchCount');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase()+' '+tags.toLowerCase();
+      var tagOk=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var qOk=(q==='')||text.indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    countEl.textContent='共 '+visible+' 部作品';
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('[data-like]');
+    if(likeBtn){
+      var num=likeBtn.querySelector('.like-num');
+      var n=parseInt(num.textContent,10);
+      var on=likeBtn.classList.toggle('active');
+      num.textContent=on?(n+1):(n-1);
+      likeBtn.firstChild.nodeValue=on?'已想看 ':'想看 ';
+      toast(on?'已加入想看片单':'已取消想看');
+      return;
+    }
+    var favBtn=e.target.closest('[data-fav]');
+    if(favBtn){
+      var fav=favBtn.classList.toggle('active');
+      favBtn.textContent=fav?'★ 已收藏':'☆ 收藏';
+      toast(fav?'已加入收藏，可在个人片单查看':'已取消收藏');
+    }
+  });
+
+  /* 点评：有用 + 展开 */
+  document.getElementById('reviews').addEventListener('click',function(e){
+    var useful=e.target.closest('[data-useful]');
+    if(useful){
+      var span=useful.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      var on=useful.classList.toggle('active');
+      span.textContent=on?n+1:n-1;
+      toast(on?'已标记为有用':'已取消标记');
+      return;
+    }
+    var more=e.target.closest('[data-more]');
+    if(more){
+      var quote=more.closest('.review-card').querySelector('blockquote');
+      var expanded=more.classList.toggle('active');
+      quote.style.fontSize=expanded?'1rem':'.93rem';
+      quote.style.lineHeight=expanded?'1.85':'1.75';
+      more.textContent=expanded?'收起':'展开';
+      toast(expanded?'已展开完整短评':'已收起短评');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var body=item.querySelector('.faq-a');
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+    body.style.maxHeight=open?(body.scrollHeight+40)+'px':'0px';
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  function openModal(){mask.classList.add('show');document.getElementById('modalClose').focus();}
+  function closeModal(){mask.classList.remove('show');document.getElementById('joinBtn').focus();}
+  document.getElementById('joinBtn').addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mask.classList.contains('show'))closeModal();});
+
+  /* 复制链接 */
+  function doCopy(){
+    var url=window.location.href;
+    var btn=document.getElementById('copyLink');
+    function done(){
+      btn.classList.add('done');
+      btn.textContent='已复制链接';
+      toast('本页链接已复制');
+      setTimeout(function(){btn.classList.remove('done');btn.textContent='复制本页链接';},2400);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(err){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLink').addEventListener('click',doCopy);
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){a.removeAttribute('aria-current');});
+          var idx=sections.indexOf(en.target);
+          if(idx>-1)navLinks[idx].setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-40% 0px -50% 0px'});
+    sections.forEach(function(s){if(s)io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
