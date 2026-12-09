@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成熟交bgmbgmbgm_成熟交bgmbgmbgm社群_成熟交bgmbgmbgm资讯</title>
+<meta name="description" content="成熟交bgmbgmbgm官方品牌页面，汇集成熟交bgmbgmbgm社群动态、活动资讯、成员故事与服务指南，倡导从容稳重的交流方式，打造可信赖的成熟社交圈层。">
+<meta name="keywords" content="成熟交bgmbgmbgm,成熟社群,成熟交友,交流圈层">
+<meta name="author" content="成熟交bgmbgmbgm">
+<meta property="og:title" content="成熟交bgmbgmbgm_成熟交bgmbgmbgm社群_成熟交bgmbgmbgm资讯">
+<meta property="og:description" content="成熟交bgmbgmbgm官方品牌页面，汇集社群动态、活动资讯与成员故事，倡导从容稳重的交流方式。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2e7d8f;
+  --brand-3:#4aa3a2;
+  --accent:#d98324;
+  --ink:#1c2733;
+  --ink-2:#45566a;
+  --ink-3:#6c7c8f;
+  --line:#dfe6ee;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --soft:#e8f1f4;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,52,80,.08);
+  --shadow-hover:0 18px 44px rgba(24,52,80,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.section{padding:clamp(48px,7vw,88px) 0;}
+.section-head{max-width:780px;margin-bottom:36px;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin-bottom:12px;
+  padding:4px 12px;background:var(--soft);border-radius:999px;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;border:none;cursor:pointer;
+  font-size:.95rem;transition:transform .25s ease,background .25s ease,box-shadow .25s ease;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-2);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-hover);}
+.btn-ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand);color:#fff;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  min-height:70px;
+}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,2vw,1.3rem);color:var(--brand);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  display:block;padding:8px 12px;border-radius:8px;font-size:.92rem;font-weight:500;color:var(--ink-2);
+  transition:background .2s ease,color .2s ease;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--soft);color:var(--brand);}
+.nav-actions{display:flex;align-items:center;gap:10px;}
+.toggle{
+  display:none;background:var(--soft);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;position:relative;
+}
+.toggle span,.toggle span::before,.toggle span::after{
+  position:absolute;left:50%;transform:translateX(-50%);
+  width:20px;height:2px;background:var(--brand);border-radius:2px;content:"";
+  transition:.25s ease;
+}
+.toggle span{top:50%;margin-top:-1px;}
+.toggle span::before{top:-6px;}
+.toggle span::after{top:6px;}
+.toggle[aria-expanded="true"] span{background:transparent;}
+.toggle[aria-expanded="true"] span::before{top:0;transform:translateX(-50%) rotate(45deg);}
+.toggle[aria-expanded="true"] span::after{top:0;transform:translateX(-50%) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#123a5c 0%,#1f4e79 45%,#2e7d8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(74,163,162,.45),transparent 55%),
+             radial-gradient(circle at 10% 88%,rgba(217,131,36,.25),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;
+  align-items:center;padding:clamp(56px,8vw,104px) 0;
+}
+.hero h1{color:#fff;}
+.hero p.lead{color:rgba(255,255,255,.86);font-size:clamp(1rem,1.4vw,1.1rem);max-width:560px;}
+.hero .eyebrow{background:rgba(255,255,255,.16);color:#dff3f2;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px;}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.7);}
+.hero .btn-ghost:hover{background:#fff;color:var(--brand);}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+  background:rgba(255,255,255,.18);border-radius:16px;overflow:hidden;margin-bottom:clamp(40px,6vw,64px);
+}
+.hero-stats div{background:rgba(13,42,66,.55);padding:20px 16px;text-align:center;}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff;line-height:1.2;}
+.hero-stats small{color:rgba(255,255,255,.75);font-size:.82rem;}
+
+/* Cards grid */
+.grid{display:grid;gap:24px;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;box-shadow:var(--shadow);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c8dae6;}
+.card .icon{
+  width:48px;height:48px;border-radius:12px;display:grid;place-items:center;
+  background:var(--soft);color:var(--brand-2);font-size:1.3rem;font-weight:700;margin-bottom:16px;
+}
+.card h3{margin-bottom:8px;}
+.card p{margin:0;font-size:.94rem;color:var(--ink-3);}
+.card .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;font-size:.78rem;color:var(--ink-3);}
+
+/* Content split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+.split figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.split .text h2{margin-top:0;}
+
+/* Filter tags */
+.tagbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
+.tag{
+  padding:8px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.86rem;cursor:pointer;transition:.22s ease;font-weight:500;
+}
+.tag:hover{border-color:var(--brand-3);color:var(--brand-2);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* News list */
+.news-item{
+  display:grid;grid-template-columns:96px 1fr;gap:20px;padding:22px 0;
+  border-bottom:1px solid var(--line);align-items:start;
+}
+.news-item:last-child{border-bottom:none;}
+.news-date{
+  background:var(--soft);border-radius:12px;padding:10px;text-align:center;color:var(--brand-2);
+}
+.news-date b{display:block;font-size:1.35rem;line-height:1.1;color:var(--brand);}
+.news-date small{font-size:.72rem;letter-spacing:.1em;}
+.news-item h3{font-size:1.06rem;margin-bottom:6px;}
+.news-item p{font-size:.92rem;margin:0;color:var(--ink-3);}
+
+/* Quote */
+.quote{
+  background:linear-gradient(120deg,#1f4e79,#2e7d8f);color:#fff;border-radius:22px;
+  padding:clamp(32px,5vw,56px);
+}
+.quote p{color:rgba(255,255,255,.9);font-size:clamp(1.05rem,1.8vw,1.3rem);font-weight:500;margin-bottom:18px;}
+.quote footer{color:#bfe3e0;font-size:.9rem;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 22px;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:16px;
+  align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-2);}
+.faq-q::after{content:"+";font-size:1.4rem;color:var(--brand-3);transition:transform .25s ease;line-height:1;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 22px;}
+.faq-item.open .faq-a{padding:0 22px 18px;max-height:300px;}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-3);}
+
+/* Interaction bar */
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;}
+.act{
+  display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  font-size:.86rem;font-weight:500;font-family:inherit;transition:.22s ease;
+}
+.act:hover{border-color:var(--brand-3);color:var(--brand-2);}
+.act.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.act.liked{background:#d9534f;border-color:#d9534f;color:#fff;}
+
+/* CTA section */
+.cta-band{
+  background:linear-gradient(135deg,#14365a,#1f4e79 60%,#2e7d8f);color:#fff;
+  border-radius:22px;padding:clamp(36px,6vw,64px);text-align:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.86);max-width:640px;margin:0 auto 26px;}
+
+/* Footer */
+footer.site{background:#102c47;color:#b9c9d8;padding:56px 0 28px;margin-top:0;}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px;}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:14px;}
+footer.site a{color:#b9c9d8;font-size:.9rem;display:block;padding:4px 0;transition:color .2s;}
+footer.site a:hover{color:#7fd3cf;}
+footer.site p{color:#8ba0b4;font-size:.88rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem;color:#7f95a9;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#102c47;color:#fff;padding:12px 24px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s ease;z-index:200;box-shadow:0 12px 32px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.totop{
+  position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.2rem;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.3s ease;z-index:90;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{background:var(--brand-2);transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:32px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;gap:28px;}
+  footer.site .cols{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .toggle{display:block;}
+  .nav-links{
+    position:absolute;top:70px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;padding:12px 16px 20px;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;gap:2px;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:12px 14px;font-size:1rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:70px 1fr;gap:14px;}
+  footer.site .cols{grid-template-columns:1fr;}
+  .hero-cta .btn{width:100%;justify-content:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">成熟交<span>bgmbgmbgm</span></a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单"><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">关于社群</a></li>
+      <li><a href="#values">交流理念</a></li>
+      <li><a href="#activities">社群活动</a></li>
+      <li><a href="#insights">资讯观察</a></li>
+      <li><a href="#stories">成员故事</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn" href="#join" style="padding:9px 20px;font-size:.88rem;">加入社群</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow">成熟交bgmbgmbgm · 官方品牌</span>
+          <h1>成熟交bgmbgmbgm：以从容姿态，建立值得信赖的成熟交流圈</h1>
+          <p class="lead">成熟交bgmbgmbgm专注于成年人的深度交流与长期关系经营。我们相信，真正有价值的连接来自清晰的边界、稳定的节奏与真诚的表达。这里汇聚愿意认真对话的人，一起把交流变成一种可持续的生活方式。</p>
+          <div class="hero-cta">
+            <a class="btn" href="#join">了解加入方式</a>
+            <a class="btn btn-ghost" href="#activities">查看近期活动</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="成熟交bgmbgmbgm社群成员在明亮的共享空间进行面对面交流" loading="eager" width="900" height="675">
+        </figure>
+      </div>
+      <div class="hero-stats">
+        <div><b>12,600+</b><small>活跃成员</small></div>
+        <div><b>38 座</b><small>城市线下站点</small></div>
+        <div><b>94%</b><small>成员年度留存</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于社群</span>
+        <h2>成熟交bgmbgmbgm是什么样的一群人</h2>
+        <p>成熟交bgmbgmbgm不是喧闹的流量池，而是一个有节奏、有边界、有温度的交流空间。成员多为在职专业人士、创业者、自由职业者与长期学习者，他们更看重交流的质量，而不是数量。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>真实身份与稳定节奏</h3>
+          <p>成熟交bgmbgmbgm鼓励成员以真实身份参与，填写可验证的职业与兴趣信息。我们不追求高频刷屏，而是以每周一次的深度话题、每月一次的线下小聚作为主要节奏。</p>
+          <div class="meta"><span>身份审核</span><span>节奏友好</span></div>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>清晰边界与相互尊重</h3>
+          <p>成人的交流需要边界感。成熟交bgmbgmbgm设有明确的社群公约，对打扰式私信、未经允许的推销、情绪化攻击都有处理机制，让每一次对话都在安全的前提下展开。</p>
+          <div class="meta"><span>社群公约</span><span>安全对话</span></div>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>长期主义的连接</h3>
+          <p>我们更关心一段关系能否持续三年，而不是三天。成熟交bgmbgmbgm以兴趣小组、同行互助、城市共学等形式，让连接自然沉淀为稳定的支持网络。</p>
+          <div class="meta"><span>长期关系</span><span>互助网络</span></div>
+        </article>
+        <article class="card">
+          <div class="icon">04</div>
+          <h3>公开透明的规则</h3>
+          <p>成熟交bgmbgmbgm的运营规则、活动费用与成员权益全部公开可查。任何一次线下活动的组织者信息、人数上限与费用明细，都会在报名页面提前公示。</p>
+          <div class="meta"><span>规则公开</span><span>费用透明</span></div>
+        </article>
+        <article class="card">
+          <div class="icon">05</div>
+          <h3>由成员共建的内容</h3>
+          <p>社群的话题、路线与共学主题，大多由成员自发提出并投票决定。成熟交bgmbgmbgm提供工具与场地支持，把话语权交还给真正参与其中的人。</p>
+          <div class="meta"><span>成员共创</span><span>投票机制</span></div>
+        </article>
+        <article class="card">
+          <div class="icon">06</div>
+          <h3>可持续的线下网络</h3>
+          <p>目前成熟交bgmbgmbgm已在38座城市建立常态化线下站点，每座城市配备一名在地协调人，负责活动落地与成员答疑，让线上认识的人有机会真实见面。</p>
+          <div class="meta"><span>38 座城市</span><span>在地协调</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES / SPLIT -->
+  <section class="section" id="values" style="background:#fff;">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=70" alt="成熟交bgmbgmbgm成员围坐进行主题圆桌讨论" loading="lazy" width="900" height="720">
+        </figure>
+        <div class="text">
+          <span class="eyebrow">交流理念</span>
+          <h2>把交流放慢，让关系走得更远</h2>
+          <p>成熟交bgmbgmbgm把"慢"当作一种方法论。我们不设置无休止的群聊滚动，而是用主题圆桌、共读计划、城市漫步等形式，让成员在具体的情境里认识彼此。一次两小时的圆桌，往往比半年的线上点赞更能建立理解。</p>
+          <p>我们同样重视倾听的比例。在成熟交bgmbgmbgm的活动现场，主持人会控制发言时长，确保每个人都有被听见的机会。正是这种克制的设计，让讨论不至于被少数声音占据。</p>
+          <h3>三条基本约定</h3>
+          <p>第一，先听再答，不急于给出结论；第二，不打听他人未主动分享的私事；第三，遇到分歧就对事不对人。这三条约定写在每一次活动的开场说明里，也是成熟交bgmbgmbgm最基础的共识。</p>
+          <div class="actions">
+            <button class="act" data-like="values"><span>♡</span><span class="num">312</span> 认同</button>
+            <button class="act" data-fav="values"><span>☆</span><span class="label">收藏理念</span></button>
+            <button class="act" data-copy>复制本页链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVITIES -->
+  <section class="section" id="activities">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社群活动</span>
+        <h2>成熟交bgmbgmbgm的常态化活动</h2>
+        <p>活动是成熟交bgmbgmbgm的骨架。我们以主题圆桌、城市漫步、共读小组与同行互助四条线并行，覆盖不同的交流深度与时间成本，方便成员按自己的节奏参与。</p>
+      </div>
+
+      <div class="tagbar" role="group" aria-label="活动类型筛选">
+        <button class="tag active" data-filter="all">全部活动</button>
+        <button class="tag" data-filter="talk">主题圆桌</button>
+        <button class="tag" data-filter="walk">城市漫步</button>
+        <button class="tag" data-filter="read">共读小组</button>
+        <button class="tag" data-filter="help">同行互助</button>
+      </div>
+
+      <div class="grid grid-3" id="activityGrid">
+        <article class="card" data-cat="talk">
+          <h3>主题圆桌：如何与不同节奏的人共事</h3>
+          <p>围绕跨代际协作中的沟通差异展开讨论，邀请三位不同行业的成员分享真实案例。适合正在带团队或参与跨部门项目的成员。</p>
+          <div class="meta"><span>每场 18 人</span><span>时长 120 分钟</span><span>每月首周六</span></div>
+        </article>
+        <article class="card" data-cat="walk">
+          <h3>城市漫步：老城区的建筑与记忆</h3>
+          <p>由在地成员带队，用两小时步行串起一条历史街区路线，边走边聊城市更新与个人记忆的关系。成熟交bgmbgmbgm的漫步活动始终保持小规模。</p>
+          <div class="meta"><span>每场 12 人</span><span>时长 150 分钟</span><span>每月中旬</span></div>
+        </article>
+        <article class="card" data-cat="read">
+          <h3>共读小组：把一本书读完并聊透</h3>
+          <p>每期四次的线上共读，每次聚焦一个章节，最后安排一次线下分享。成熟交bgmbgmbgm提供讨论提纲与引导问题，降低参与门槛。</p>
+          <div class="meta"><span>每期 24 人</span><span>四周一期</span><span>线上为主</span></div>
+        </article>
+        <article class="card" data-cat="help">
+          <h3>同行互助：职业转折期的经验交换</h3>
+          <p>面向正在经历职业转型的成员，以小组形式交换经验与资源。成熟交bgmbgmbgm的互助小组强调保密原则，所有分享内容不在组外转述。</p>
+          <div class="meta"><span>每组 8 人</span><span>双周一次</span><span>需申请</span></div>
+        </article>
+        <article class="card" data-cat="talk">
+          <h3>主题圆桌：成年人如何重建社交勇气</h3>
+          <p>从"害怕打扰别人"这一常见心理切入，讨论成熟交流中的主动与分寸。现场设置了匿名提问环节，让不便公开的问题也能得到回应。</p>
+          <div class="meta"><span>每场 18 人</span><span>时长 120 分钟</span><span>每月末周六</span></div>
+        </article>
+        <article class="card" data-cat="walk">
+          <h3>城市漫步：河岸晨间同行</h3>
+          <p>清晨六点半集合，沿河岸步行五公里，途中不设强制话题。成熟交bgmbgmbgm相信，并肩走路本身就是一种低压力的交流方式。</p>
+          <div class="meta"><span>每场 20 人</span><span>时长 90 分钟</span><span>每周日</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section class="section" id="insights" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯观察</span>
+        <h2>成熟交bgmbgmbgm近期动态与观察</h2>
+        <p>我们持续记录社群里的真实变化，也把一些值得分享的观察整理成简短的资讯，供成员与关注成熟交流议题的朋友参考。</p>
+      </div>
+
+      <div class="news-item">
+        <div class="news-date"><b>12</b><small>月 02 日</small></div>
+        <div>
+          <h3>成熟交bgmbgmbgm冬季圆桌季开启，四城同步</h3>
+          <p>12月起，成熟交bgmbgmbgm在四座城市同步开启冬季圆桌季，主题聚焦"关系中的分寸感"。报名通道在成员中心开放，每场保留少量新成员席位，以便新老朋友比例保持均衡。</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-date"><b>11</b><small>月 26 日</small></div>
+        <div>
+          <h3>城市漫步路线新增三条，均由在地成员设计</h3>
+          <p>本轮新增的三条路线分别位于老工业区、滨水绿道与大学城周边。路线设计者均为加入成熟交bgmbgmbgm两年以上的成员，他们在提交方案时附上了详尽的步行时长与休息点说明。</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-date"><b>11</b><small>月 18 日</small></div>
+        <div>
+          <h3>同行互助小组完成第四轮配对</h3>
+          <p>本轮共有 96 名成员参与配对，按行业与转型方向分为 12 个小组。成熟交bgmbgmbgm在配对前进行了意向问卷，尽量让组内成员的经验阶段互补，而不是简单按职级划分。</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-date"><b>11</b><small>月 05 日</small></div>
+        <div>
+          <h3>社群公约修订：进一步明确私信边界</h3>
+          <p>根据成员反馈，成熟交bgmbgmbgm对社群公约作出修订，明确未经对方同意不得连续发送私人信息，并补充了投诉处理的时间承诺。修订稿已在成员中心全文公示。</p>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-date"><b>10</b><small>月 22 日</small></div>
+        <div>
+          <h3>共读小组累计完成 40 期，回收问卷逾千份</h3>
+          <p>自启动以来，成熟交bgmbgmbgm共读小组已累计完成 40 期，覆盖社科、传记与写作三个方向。问卷显示，超过七成成员认为固定的阅读节奏帮助自己重新建立了深度阅读习惯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="section" id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">成员故事</span>
+        <h2>他们在成熟交bgmbgmbgm找到的交流方式</h2>
+        <p>这些故事来自不同城市、不同职业的成员。它们的共同点是：没有戏剧性的转折，只有一段关系在时间里慢慢变得可靠。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>从一次圆桌，到三年的固定早餐会</h3>
+          <p>林女士加入成熟交bgmbgmbgm时刚换到一座陌生城市。她在一次圆桌上认识了三位同行业的成员，后来他们约定每周三早上一起吃早餐。三年过去，这个早餐会没有中断过，话题从工作延伸到家庭与健康。</p>
+          <div class="meta"><span>加入 3 年</span><span>华东地区</span></div>
+        </article>
+        <article class="card">
+          <h3>在城市漫步里重新认识自己住的地方</h3>
+          <p>陈先生在这座城市住了十二年，却从未认真走过老城区的巷子。参加成熟交bgmbgmbgm的漫步活动后，他开始自己记录街区变化，如今已整理出两本手写笔记，并在社群内做过一次分享。</p>
+          <div class="meta"><span>加入 2 年</span><span>华南地区</span></div>
+        </article>
+        <article class="card">
+          <h3>互助小组帮他度过了职业空窗期</h3>
+          <p>赵先生在一次行业调整中离开原岗位，加入了成熟交bgmbgmbgm的同行互助小组。组内成员帮他梳理了简历与方向，也介绍了几个机会。他后来回组做过分享，主题是"如何接受不确定"。</p>
+          <div class="meta"><span>加入 1 年半</span><span>华北地区</span></div>
+        </article>
+        <article class="card">
+          <h3>把共读变成家庭习惯的一位成员</h3>
+          <p>周女士最初只是想找一群人把书读完。四期共读之后，她把这套节奏带回了家，与孩子约定每周固定阅读时间。她说，成熟交bgmbgmbgm给她的不是书单，而是一种可以复制的生活安排。</p>
+          <div class="meta"><span>加入 2 年</span><span>西南地区</span></div>
+        </article>
+      </div>
+
+      <div style="margin-top:40px;" class="quote">
+        <p>"成熟交bgmbgmbgm让我意识到，成年人的社交不必热闹，只需要稳定与真诚。知道有一群人在同一个节奏上，本身就是一种安心。"</p>
+        <footer>—— 社群成员，加入成熟交bgmbgmbgm 第 4 年</footer>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于成熟交bgmbgmbgm的常见问题</h2>
+        <p>如果你正在考虑是否加入，下面这些问题可能已经有人问过。如果仍有疑问，可以在加入页面留下联系方式，我们会安排成员为你解答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">加入成熟交bgmbgmbgm需要什么条件？</button>
+        <div class="faq-a"><p>年满十八周岁、愿意遵守社群公约即可申请。我们更看重参与者是否愿意认真交流，而不是关注职业头衔或社交资源。申请时会填写一份简短的意向问卷，用于了解你的兴趣方向与可参与的活动类型。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">成员费用如何计算？</button>
+        <div class="faq-a"><p>成熟交bgmbgmbgm不收取高额会员费。线上共读与部分分享活动对成员免费；线下活动仅收取场地与物料成本，费用在报名页面逐项公示。任何额外收费都需要在活动说明中明确列出。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如果遇到不舒服的交流怎么办？</button>
+        <div class="faq-a"><p>可以在成员中心提交反馈，或直接联系所在城市的在地协调人。成熟交bgmbgmbgm承诺在收到反馈后的两个工作日内响应，并视情况采取提醒、限制互动或移出社群等措施。所有处理过程均会告知反馈人。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">我的个人信息会被公开吗？</button>
+        <div class="faq-a"><p>不会。成熟交bgmbgmbgm仅在成员主动展示的范围内公开昵称与兴趣标签，职业与联系方式默认不对外显示。成员可以随时在设置中调整可见范围，退出社群后相关信息会在合理期限内清除。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">所在城市还没有线下站点怎么办？</button>
+        <div class="faq-a"><p>可以先进线上共读与同行互助小组。当同一城市的活跃成员达到一定数量后，成熟交bgmbgmbgm会协助招募在地协调人并启动线下活动。你也可以主动申请成为协调人。</p></div>
+      </div>
+
+      <div class="actions">
+        <button class="act" data-like="faq"><span>♡</span><span class="num">178</span> 有帮助</button>
+        <button class="act" data-fav="faq"><span>☆</span><span class="label">收藏问答</span></button>
+        <button class="act" data-copy>复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>加入成熟交bgmbgmbgm，从一次认真的对话开始</h2>
+        <p>留下你的联系方式与兴趣方向，我们会邀请你参加最近的一场线上说明会或城市圆桌。没有推销，没有频繁打扰，只有一次让你了解社群的机会。</p>
+        <a class="btn" href="#top">返回顶部了解详情</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>成熟交bgmbgmbgm</h4>
+        <p>一个以成熟、稳定、真诚为底色的交流社群。我们相信，好的关系需要时间，也需要合适的方式。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#about">关于社群</a>
+        <a href="#values">交流理念</a>
+        <a href="#activities">社群活动</a>
+      </div>
+      <div>
+        <h4>更多内容</h4>
+        <a href="#insights">资讯观察</a>
+        <a href="#stories">成员故事</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <a href="#join">申请加入</a>
+        <a href="#activities">查看活动</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 成熟交bgmbgmbgm 社群 · 保留所有权利</span>
+      <span>倡导理性交流 · 尊重个人边界</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  // Mobile nav
+  var toggle=document.getElementById('navToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  links.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // Likes
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var n=parseInt(num.textContent,10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent=n-1;
+        btn.querySelector('span').textContent='♡';
+        showToast('已取消认同');
+      }else{
+        btn.classList.add('liked');
+        num.textContent=n+1;
+        btn.querySelector('span').textContent='♥';
+        showToast('感谢你的认同');
+      }
+    });
+  });
+
+  // Favorites
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var label=btn.querySelector('.label');
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        label.textContent=label.textContent.replace('已收藏','收藏').replace('收藏理念','收藏理念').replace('收藏问答','收藏问答');
+        if(!label.textContent.startsWith('已')){
+          // reset to base text
+          label.textContent=btn.dataset.fav==='values'?'收藏理念':'收藏问答';
+        }
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('on');
+        label.textContent='已收藏';
+        showToast('收藏成功');
+      }
+    });
+  });
+
+  // Copy link
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');}).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('请手动复制地址栏链接');
+      }
+    });
+  });
+
+  // Activity filter
+  var tags=document.querySelectorAll('.tag');
+  var cards=document.querySelectorAll('#activityGrid .card');
+  tags.forEach(function(tag){
+    tag.addEventListener('click',function(){
+      tags.forEach(function(t){t.classList.remove('active');});
+      tag.classList.add('active');
+      var f=tag.dataset.filter;
+      cards.forEach(function(card){
+        var show=(f==='all'||card.dataset.cat===f);
+        card.style.display=show?'':'none';
+      });
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // Back to top
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){totop.classList.add('show');}else{totop.classList.remove('show');}
+  },{passive:true});
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"成熟交bgmbgmbgm",
+  "alternateName":"成熟交bgmbgmbgm社群",
+  "description":"成熟交bgmbgmbgm是一个面向成年人的成熟交流社群，以主题圆桌、城市漫步、共读小组与同行互助为主要形式，倡导稳定、真诚、有边界的交流方式。",
+  "url":"https://www.example.com/",
+  "foundingDate":"2021",
+  "areaServed":"中国",
+  "sameAs":[
+    "https://www.example.com/about",
+    "https://www.example.com/activities"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"成熟交bgmbgmbgm",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
